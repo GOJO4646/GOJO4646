@@ -78,19 +78,6 @@
 
 ---
 
-## 🚀 Featured Projects
-
-| Project | Description | Tech | Link |
-| :--- | :--- | :--- | :--- |
-| **ANTI-PROXY1** | Anti-Proxy Smart Attendance System using Face Biometrics & GPS Geofence | `Python` · `FastAPI` · `React` · `Vite` | [View Repo](https://github.com/sachin07-a/ANTI-PROXY1z) |
-| **REA-PLANT** | A Plant-Promodoro Application Reverse engineered Using REA-Skill | `CSS3` . `React` . `Typescript` . `NodeJs` | [View Repo](https://github.com/sachin07-a/rea-plant) |
-| **UI-PAGE-4** | Swiggy landing page UI clone built with HTML & Tailwind CSS | `HTML5` · `Tailwind CSS` | [View Repo](https://github.com/sachin07-a/UI-PAGE-4) |
-| **UI-PAGE-3** | Microsoft UI Clone — Modern Homepage & Navigation UI | `HTML5` · `CSS3` | [View Repo](https://github.com/sachin07-a/UI-PAGE-3) |
-| **UI-PAGE-2** | Porsche 911 GT3 Landing Page UI handcrafted with HTML5 & CSS3 | `HTML5` · `CSS3` | [View Repo](https://github.com/sachin07-a/UI-PAGE-2) |
-| **UI-PAGE-1** | EDUFLEX — Modern Learning Platform landing page UI with CSS Flexbox | `HTML5` · `CSS3` | [View Repo](https://github.com/sachin07-a/UI-PAGE-1) |
-
----
-
 ## 🎯 Current Focus
 
 - [x] Core Programming (`C`, `C++`, `Python`,'Javascript')
@@ -100,29 +87,7 @@
 - [ ] Data Structures & Algorithms in `C++`
 - [ ] AI & Data Science (`NumPy`, `Pandas`, `Scikit-learn`, `LLMs`)
 
-
 ---
-
-## 📊 GitHub Stats & Streak
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sachin07-a&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sachin07-a&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sachin07-a&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
-## 📈 Activity Graph
-
-<p align="center">
-  <a href="https://github.com/sachin07-a">
-    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sachin07-a&theme=tokyo-night&hide_border=true" alt="Sachin's GitHub Activity Graph" />
-  </a>
-</p>
 
 ---
 
